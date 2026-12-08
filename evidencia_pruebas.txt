@@ -1,0 +1,13 @@
+test_01_apertura_inicia_en_cero (pruebas.test_banco.PruebasBanco.test_01_apertura_inicia_en_cero) ... ok
+test_02_deposito_y_retiro (pruebas.test_banco.PruebasBanco.test_02_deposito_y_retiro) ... ok
+test_03_rechazos_conservan_saldo_e_historial (pruebas.test_banco.PruebasBanco.test_03_rechazos_conservan_saldo_e_historial) ... ok
+test_04_persistencia_tras_reiniciar (pruebas.test_banco.PruebasBanco.test_04_persistencia_tras_reiniciar) ... ok
+test_05_retiro_exacto_deja_cero (pruebas.test_banco.PruebasBanco.test_05_retiro_exacto_deja_cero) ... ok
+test_06_cuenta_inexistente (pruebas.test_banco.PruebasBanco.test_06_cuenta_inexistente) ... ok
+test_07_titular_incompleto (pruebas.test_banco.PruebasBanco.test_07_titular_incompleto) ... ok
+test_08_numeros_unicos (pruebas.test_banco.PruebasBanco.test_08_numeros_unicos) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.037s
+
+OK
